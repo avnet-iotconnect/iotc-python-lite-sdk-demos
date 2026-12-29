@@ -226,7 +226,7 @@ Once running, system telemetry streams to /IOTCONNECT every 10 seconds. Use the 
 | `ask-agent` | request needing live data, e.g. `what time is it` | Function calling: the LLM picks a real board tool (time, temperature, memory, uptime, IP), the board executes it, and the grounded answer plus the full reasoning chain arrive as `agent_*` telemetry. See [Agent](#10-agent-llm-with-real-board-tools-ask-agent) |
 | `agent-start` | — | Pre-warms the agent session (~1 min) so the first question answers quickly |
 | `agent-stop` | — | Stops the agent’s persistent LLM session (auto-stops after 60 idle minutes) |
-| `set-model` | `danube-500M-q8` or `danube-500M-q4` | Selects the LLM used for subsequent commands. An invalid name returns the list of available models. See MODEL-PUSH.md to add your own. |
+| `set-model` | `danube-500M-q8` or `danube-500M-q4` | Selects the LLM used for subsequent commands. An invalid name returns the list of available models. See [MODEL-PUSH.md](./genai-flow-demo/docs/MODEL-PUSH.md) to add your own. |
 | `get-ip` | — | Returns the board's local IP address |
 
 > [!NOTE]
