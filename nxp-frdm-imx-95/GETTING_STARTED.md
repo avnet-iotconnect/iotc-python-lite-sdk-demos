@@ -105,7 +105,7 @@ audio jack that can optionally be utilized in a subsequent lab for the GenAI voi
 
 The next step is to onboard your device into /IOTCONNECT. This will be done via the online /IOTCONNECT user interface.
 
-Follow [this guide](../common/general-guides/UI-ONBOARD.md) to walk you through the process.
+Follow [this guide](../common/general-guides/UI-ONBOARD.md) to walk you through the process, but use this device template: [genai-flow-template.json](./genai-flow-demo/genai-flow-template.json).
 
 ## 6. Configure the NXP eIQ GenAI Flow
 
