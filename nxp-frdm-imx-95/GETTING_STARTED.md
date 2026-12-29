@@ -224,9 +224,9 @@ Once running, system telemetry streams to /IOTCONNECT every 10 seconds. Use the 
 |---|---|---|
 | `ask-llm` | prompt text, e.g. `What is the capital of France?` | Runs the prompt through the on-device LLM. The command is acknowledged immediately; the response arrives as `llm_response` telemetry along with `llm_ttft`, `llm_gen_time`, `llm_tps`, and `llm_token_count` |
 | `ask-agent` | request needing live data, e.g. `what time is it` | Function calling: the LLM picks a real board tool (time, temperature, memory, uptime, IP), the board executes it, and the grounded answer plus the full reasoning chain arrive as `agent_*` telemetry. See [Agent](#10-agent-llm-with-real-board-tools-ask-agent) |
-| `agent-start` | — | Pre-warms the agent session (~1 min) so the first question answers in seconds — send at booth open |
-| `agent-stop` | — | Stops the agent’s persistent LLM session (it also auto-stops after 60 idle minutes — `agent_idle_timeout_s`) |
-| `set-model` | `danube-500M-q8`, `danube-500M-q4`, any GGUF model name from `/opt/llama/models` (e.g. `qwen2.5-1.5b-instruct-q4_k_m`), or an Ara240 model served by the AAF connector | Selects the LLM used for subsequent commands. GGUF models run via llama.cpp on the CPU; picking an Ara240 model switches the backend to `ara2` automatically. An invalid name returns the list of available models |
+| `agent-start` | — | Pre-warms the agent session (~1 min) so the first question answers quickly |
+| `agent-stop` | — | Stops the agent’s persistent LLM session (auto-stops after 60 idle minutes) |
+| `set-model` | `danube-500M-q8` or `danube-500M-q4` | Selects the LLM used for subsequent commands. An invalid name returns the list of available models. See MODEL-PUSH.md to add your own. |
 | `get-ip` | — | Returns the board's local IP address |
 
 > [!NOTE]
