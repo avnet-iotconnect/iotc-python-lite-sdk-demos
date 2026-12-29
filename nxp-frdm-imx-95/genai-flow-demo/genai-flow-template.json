@@ -440,7 +440,7 @@
             "isOTACommand": false
         },
         {
-            "name": "Set LLM Model (danube / qwen GGUF / Ara240 model name)",
+            "name": "Set LLM Model (danube-500M-q8 | danube-500M-q8)",
             "command": "set-model",
             "requiredParam": true,
             "requiredAck": true,
