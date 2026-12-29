@@ -197,7 +197,7 @@ Use the included `install.sh` script to install the demo's dependencies and set 
 
 ### Run
 
-To run the demo, execute the `app.py` script:
+To run the demo, execute the `app.py` script from within the `/opt/demo` directory:
 
 ```bash
 python3 app.py
